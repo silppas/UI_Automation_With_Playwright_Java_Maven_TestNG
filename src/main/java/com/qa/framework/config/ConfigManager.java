@@ -14,7 +14,9 @@ public class ConfigManager {
     static {
 
         // Reads the environment from Maven mvn clean test -Denv=staging defaults to QA when not provided.
-        String environment = System.getProperty("env", "qa");
+        String environment = System.getProperty("env", "qa")
+                           .trim()
+                           .toLowerCase();
         // Dynamically constructs the configuration resource path 
 
         String fileName = "config/" + environment + ".properties";

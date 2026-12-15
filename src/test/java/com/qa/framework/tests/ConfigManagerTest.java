@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 import com.qa.framework.config.ConfigManager;
 
 public class ConfigManagerTest {
-    
+
 @Test
 public void testBaseUrl()
 {
